@@ -1,0 +1,2027 @@
+﻿g++.exe : In file 
+included from include
+/transaction/transact
+ion_manager.h:4,
+At line:1 char:1
++ & g++ -std=c++17 
+-Iinclude -o 
+dbms.exe 
+(Get-ChildItem -Path 
+src -Recu ...
++ ~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~
+    + CategoryInfo   
+           : NotSpe  
+  cified: (In file   
+  include...on_ma    
+nager.h:4,:Strin    
+g) [], RemoteExc    
+eption
+    + FullyQualified 
+   ErrorId : Native  
+  CommandError
+ 
+                 
+from C:\Users\dwive\O
+neDrive\Attachments\D
+BMS_PROJECT\src\main.
+cpp:33:
+include/transaction/t
+ransaction.h:12:12: 
+error: different 
+underlying type in 
+enum 'enum class mini
+db::TransactionState'
+   12 | enum class 
+TransactionState {
+      |            
+^~~~~~~~~~~~~~~~
+In file included 
+from C:\Users\dwive\O
+neDrive\Attachments\D
+BMS_PROJECT\src\main.
+cpp:7:
+include/common/types.
+h:106:12: note: 
+previous definition 
+here
+  106 | enum class 
+TransactionState : 
+uint8_t {
+      |            
+^~~~~~~~~~~~~~~~
+include/transaction/t
+ransaction.h:12:12: 
+error: multiple 
+definition of 'enum 
+class minidb::Transac
+tionState'
+   12 | enum class 
+TransactionState {
+      |            
+^~~~~~~~~~~~~~~~
+include/common/types.
+h:106:12: note: 
+previous definition 
+here
+  106 | enum class 
+TransactionState : 
+uint8_t {
+      |            
+^~~~~~~~~~~~~~~~
+In file included 
+from C:\Users\dwive\O
+neDrive\Attachments\D
+BMS_PROJECT\src\main.
+cpp:34:
+include/transaction/m
+vcc_manager.h:102:48:
+ error: 'Hash' is 
+not a member of 
+'minidb::RID'
+  102 |     std::unor
+dered_map<RID, 
+VersionInfo*, 
+RID::Hash> 
+version_chains_;
+      |              
+                     
+             ^~~~
+include/transaction/m
+vcc_manager.h:102:52:
+ error: template 
+argument 3 is invalid
+  102 |     std::unor
+dered_map<RID, 
+VersionInfo*, 
+RID::Hash> 
+version_chains_;
+      |              
+                     
+                 ^
+In file included 
+from include/recovery
+/wal_manager.h:5,
+                 
+from C:\Users\dwive\O
+neDrive\Attachments\D
+BMS_PROJECT\src\main.
+cpp:37:
+include/recovery/log_
+record.h:46:39: 
+error: static 
+assertion failed: 
+LogRecordHeader 
+should be 28 bytes
+   46 | static_assert
+(sizeof(LogRecordHead
+er) == 28, 
+"LogRecordHeader 
+should be 28 bytes");
+      |              
+ ~~~~~~~~~~~~~~~~~~~~
+~~~~^~~~~
+include/recovery/log_
+record.h:46:39: 
+note: the comparison 
+reduces to '(40 == 
+28)'
+In file included 
+from C:/msys64/ucrt64
+/include/c++/15.2.0/m
+emory:80,
+                 
+from C:\Users\dwive\O
+neDrive\Attachments\D
+BMS_PROJECT\src\main.
+cpp:2:
+C:/msys64/ucrt64/incl
+ude/c++/15.2.0/bits/u
+nique_ptr.h: In 
+instantiation of 'std
+::__detail::__unique_
+ptr_t<_Tp> std::make_
+unique(_Args&& ...) 
+[with _Tp = minidb::B
+ufferPoolManager; 
+_Args = {minidb::File
+Manager*, long long 
+unsigned int&}; __det
+ail::__unique_ptr_t<_
+Tp> = __detail::__uni
+que_ptr_t<minidb::Buf
+ferPoolManager>]':
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\main.cpp:6
+0:59:   required 
+from here
+   60 |         
+buffer_pool_ = std::m
+ake_unique<BufferPool
+Manager>(
+      |              
+          ~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~^
+   61 |             
+file_manager_.get(),
+      |             
+~~~~~~~~~~~~~~~~~~~~ 
+                     
+     
+   62 |             C
+onfig::GetInstance().
+buffer_pool_size
+      |             ~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~     
+    
+   63 |         );
+      |         ~    
+                     
+                     
+    
+C:/msys64/ucrt64/incl
+ude/c++/15.2.0/bits/u
+nique_ptr.h:1085:30: 
+error: invalid 
+conversion from 'mini
+db::FileManager*' to 
+'size_t' {aka 'long 
+long unsigned int'} 
+[-fpermissive]
+ 1085 |     { return 
+unique_ptr<_Tp>(new _
+Tp(std::forward<_Args
+>(__args)...)); }
+      |              
+                ^~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~
+      |              
+                |
+      |              
+                
+minidb::FileManager*
+In file included 
+from include/storage/
+heap_file.h:5,
+                 
+from C:\Users\dwive\O
+neDrive\Attachments\D
+BMS_PROJECT\src\main.
+cpp:10:
+include/common/buffer
+_pool.h:30:30: note: 
+initializing 
+argument 1 of 'minidb
+::BufferPoolManager::
+BufferPoolManager(siz
+e_t, minidb::FileMana
+ger*)'
+   30 |     BufferPoo
+lManager(size_t 
+pool_size, 
+FileManager* 
+file_manager);
+      |              
+         
+~~~~~~~^~~~~~~~~
+C:/msys64/ucrt64/incl
+ude/c++/15.2.0/bits/u
+nique_ptr.h:1085:30: 
+error: invalid 
+conversion from 
+'long long unsigned 
+int' to 'minidb::File
+Manager*' 
+[-fpermissive]
+ 1085 |     { return 
+unique_ptr<_Tp>(new _
+Tp(std::forward<_Args
+>(__args)...)); }
+      |              
+                ^~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~
+      |              
+                |
+      |              
+                long 
+long unsigned int
+include/common/buffer
+_pool.h:30:54: note: 
+initializing 
+argument 2 of 'minidb
+::BufferPoolManager::
+BufferPoolManager(siz
+e_t, minidb::FileMana
+ger*)'
+   30 |     BufferPoo
+lManager(size_t 
+pool_size, 
+FileManager* 
+file_manager);
+      |              
+                     
+      ~~~~~~~~~~~~~^~
+~~~~~~~~~~
+In file included 
+from C:/msys64/ucrt64
+/include/c++/15.2.0/b
+its/alloc_traits.h:33
+,
+                 
+from C:/msys64/ucrt64
+/include/c++/15.2.0/e
+xt/alloc_traits.h:36,
+                 
+from C:/msys64/ucrt64
+/include/c++/15.2.0/b
+its/basic_string.h:41
+,
+                 
+from C:/msys64/ucrt64
+/include/c++/15.2.0/s
+tring:56,
+                 
+from include/common/t
+ypes.h:4,
+                 
+from include/common/b
+uffer_pool.h:3,
+                 
+from C:\Users\dwive\O
+neDrive\Attachments\D
+BMS_PROJECT\src\commo
+n\buffer_pool.cpp:1:
+C:/msys64/ucrt64/incl
+ude/c++/15.2.0/bits/s
+tl_construct.h: In 
+instantiation of 
+'void std::_Construct
+(_Tp*, _Args&& ...) 
+[with _Tp = 
+minidb::Page; _Args 
+= {minidb::Page}]':
+C:/msys64/ucrt64/incl
+ude/c++/15.2.0/bits/s
+tl_uninitialized.h:14
+5:17:   required 
+from 
+'_ForwardIterator std
+::__do_uninit_copy(_I
+nputIterator, 
+_Sentinel, 
+_ForwardIterator) 
+[with _InputIterator 
+= move_iterator<minid
+b::Page*>; _Sentinel 
+= move_iterator<minid
+b::Page*>; 
+_ForwardIterator = 
+minidb::Page*]'
+  145 |         std::
+_Construct(std::__add
+ressof(*__result), 
+*__first);
+      |         ~~~~~
+~~~~~~~~~~^~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~
+C:/msys64/ucrt64/incl
+ude/c++/15.2.0/bits/s
+tl_uninitialized.h:26
+6:30:   required 
+from 
+'_ForwardIterator std
+::uninitialized_copy(
+_InputIterator, 
+_InputIterator, 
+_ForwardIterator) 
+[with _InputIterator 
+= move_iterator<minid
+b::Page*>; 
+_ForwardIterator = 
+minidb::Page*]'
+  266 |         
+return std::__do_unin
+it_copy(__first, 
+__last, __result);
+      |              
+  ~~~~~~~~~~~~~~~~~~~
+~~^~~~~~~~~~~~~~~~~~~
+~~~~~~~~
+C:/msys64/ucrt64/incl
+ude/c++/15.2.0/bits/s
+tl_uninitialized.h:63
+7:37:   required 
+from 
+'_ForwardIterator std
+::__uninitialized_cop
+y_a(_InputIterator, 
+_Sentinel, 
+_ForwardIterator, 
+allocator<_Tp>&) 
+[with _InputIterator 
+= move_iterator<minid
+b::Page*>; _Sentinel 
+= move_iterator<minid
+b::Page*>; 
+_ForwardIterator = 
+minidb::Page*; _Tp = 
+minidb::Page]'
+  637 |       return 
+std::uninitialized_co
+py(__first, __last, 
+__result);
+      |              
+~~~~~~~~~~~~~~~~~~~~~
+~~^~~~~~~~~~~~~~~~~~~
+~~~~~~~~
+C:/msys64/ucrt64/incl
+ude/c++/15.2.0/bits/s
+tl_uninitialized.h:66
+4:2:   required from 
+'_ForwardIterator std
+::__uninitialized_mov
+e_if_noexcept_a(_Inpu
+tIterator, 
+_InputIterator, 
+_ForwardIterator, 
+_Allocator&) [with 
+_InputIterator = 
+minidb::Page*; 
+_ForwardIterator = 
+minidb::Page*; 
+_Allocator = allocato
+r<minidb::Page>]'
+  663 |       return 
+std::__uninitialized_
+copy_a
+      |              
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~
+  664 |         (_GLI
+BCXX_MAKE_MOVE_IF_NOE
+XCEPT_ITERATOR(__firs
+t),
+      |         ^~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~
+  665 |          _GLI
+BCXX_MAKE_MOVE_IF_NOE
+XCEPT_ITERATOR(__last
+), __result, 
+__alloc);
+      |          ~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+C:/msys64/ucrt64/incl
+ude/c++/15.2.0/bits/v
+ector.tcc:825:46:   
+required from 'void 
+std::vector<_Tp, _All
+oc>::_M_default_appen
+d(size_type) [with 
+_Tp = minidb::Page; 
+_Alloc = std::allocat
+or<minidb::Page>; 
+size_type = long 
+long unsigned int]'
+  825 |              
+       std::__uniniti
+alized_move_if_noexce
+pt_a(
+      |              
+       ~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~^
+  826 |              
+         
+__old_start, 
+__old_finish, 
+__new_start,
+      |              
+         ~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~
+  827 |              
+         _M_get_Tp_al
+locator());
+      |              
+         ~~~~~~~~~~~~
+~~~~~~~~~~           
+     
+C:/msys64/ucrt64/incl
+ude/c++/15.2.0/bits/s
+tl_vector.h:1146:4:  
+ required from 'void 
+std::vector<_Tp, _All
+oc>::resize(size_type
+) [with _Tp = 
+minidb::Page; _Alloc 
+= std::allocator<mini
+db::Page>; size_type 
+= long long unsigned 
+int]'
+ 1146 |           _M_
+default_append(__new_
+size - size());
+      |           
+^~~~~~~~~~~~~~~~~
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\common\buf
+fer_pool.cpp:10:18:  
+ required from here
+   10 |     pages_.re
+size(pool_size_);
+      |     ~~~~~~~~~
+~~~~^~~~~~~~~~~~
+C:/msys64/ucrt64/incl
+ude/c++/15.2.0/bits/s
+tl_construct.h:133:7:
+ error: use of 
+deleted function 'min
+idb::Page::Page(minid
+b::Page&&)'
+  133 |       ::new(s
+tatic_cast<void*>(__p
+)) _Tp(std::forward<_
+Args>(__args)...);
+      |       ^~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~
+In file included 
+from include/common/b
+uffer_pool.h:4:
+include/common/page.h
+:19:7: note: 'minidb:
+:Page::Page(minidb::P
+age&&)' is 
+implicitly deleted 
+because the default 
+definition would be 
+ill-formed:
+   19 | class Page {
+      |       ^~~~
+include/common/page.h
+:19:7: error: use of 
+deleted function 'std
+::atomic<int>::atomic
+(const 
+std::atomic<int>&)'
+In file included 
+from include/common/p
+age.h:5:
+C:/msys64/ucrt64/incl
+ude/c++/15.2.0/atomic
+:839:7: note: 
+declared here
+  839 |       
+atomic(const 
+atomic&) = delete;
+      |       ^~~~~~
+include/common/page.h
+:19:7: note: use '-fd
+iagnostics-all-candid
+ates' to display 
+considered candidates
+   19 | class Page {
+      |       ^~~~
+include/common/page.h
+:19:7: error: use of 
+deleted function 'std
+::shared_mutex::share
+d_mutex(const 
+std::shared_mutex&)'
+In file included 
+from include/common/p
+age.h:6:
+C:/msys64/ucrt64/incl
+ude/c++/15.2.0/shared
+_mutex:422:5: note: 
+declared here
+  422 |     
+shared_mutex(const 
+shared_mutex&) = 
+delete;
+      |     
+^~~~~~~~~~~~
+include/common/page.h
+:19:7: note: use '-fd
+iagnostics-all-candid
+ates' to display 
+considered candidates
+   19 | class Page {
+      |       ^~~~
+C:/msys64/ucrt64/incl
+ude/c++/15.2.0/bits/s
+tl_construct.h:133:7:
+ note: use '-fdiagnos
+tics-all-candidates' 
+to display 
+considered candidates
+  133 |       ::new(s
+tatic_cast<void*>(__p
+)) _Tp(std::forward<_
+Args>(__args)...);
+      |       ^~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\execution\
+index_scan_executor.c
+pp: In member 
+function 'virtual 
+void minidb::IndexSca
+nExecutor::Open()':
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\execution\
+index_scan_executor.c
+pp:30:44: error: no 
+match for 
+'operator=' (operand 
+types are 'std::uniqu
+e_ptr<minidb::BPlusTr
+eeIterator>' and 'min
+idb::BPlusTreeIterato
+r')
+   30 |     
+iterator_ = index_->S
+canFrom(start_key_);
+      |              
+                     
+         ^
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\execution\
+index_scan_executor.c
+pp:30:44: note: 
+there are 3 
+candidates
+In file included 
+from C:/msys64/ucrt64
+/include/c++/15.2.0/m
+emory:80,
+                 
+from include/executio
+n/executor.h:7,
+                 
+from include/executio
+n/index_scan_executor
+.h:3,
+                 
+from C:\Users\dwive\O
+neDrive\Attachments\D
+BMS_PROJECT\src\execu
+tion\index_scan_execu
+tor.cpp:1:
+C:/msys64/ucrt64/incl
+ude/c++/15.2.0/bits/u
+nique_ptr.h:425:9: 
+note: candidate 1: 
+'template<class _Up, 
+class _Ep> typename s
+td::enable_if<std::__
+and_<std::__and_<std:
+:is_convertible<typen
+ame 
+std::unique_ptr<_Up, 
+_Ep>::pointer, 
+typename std::__uniq_
+ptr_impl<_Tp, 
+_Dp>::pointer>, std::
+__not_<std::is_array<
+_Up> > >, std::is_ass
+ignable<_T2&, _U2&&> 
+>::value, 
+std::unique_ptr<_Tp, 
+_Dp>&>::type 
+std::unique_ptr<_Tp, 
+_Dp>::operator=(std::
+unique_ptr<_Up, 
+_Ep>&&) [with _Ep = 
+_Up; _Tp = minidb::BP
+lusTreeIterator; _Dp 
+= std::default_delete
+<minidb::BPlusTreeIte
+rator>]'
+  425 |         opera
+tor=(unique_ptr<_Up, 
+_Ep>&& __u) noexcept
+      |         
+^~~~~~~~
+C:/msys64/ucrt64/incl
+ude/c++/15.2.0/bits/u
+nique_ptr.h:425:9: 
+note: template 
+argument deduction/su
+bstitution failed:
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\execution\
+index_scan_executor.c
+pp:30:44: note:   'mi
+nidb::BPlusTreeIterat
+or' is not derived 
+from 'std::unique_ptr
+<_Tp, _Dp>'
+   30 |     
+iterator_ = index_->S
+canFrom(start_key_);
+      |              
+                     
+         ^
+C:/msys64/ucrt64/incl
+ude/c++/15.2.0/bits/u
+nique_ptr.h:409:19: 
+note: candidate 2: 's
+td::unique_ptr<_Tp, 
+_Dp>& 
+std::unique_ptr<_Tp, 
+_Dp>::operator=(std::
+unique_ptr<_Tp, 
+_Dp>&&) [with _Tp = m
+inidb::BPlusTreeItera
+tor; _Dp = std::defau
+lt_delete<minidb::BPl
+usTreeIterator>]'
+  409 |       
+unique_ptr& operator=
+(unique_ptr&&) = 
+default;
+      |              
+     ^~~~~~~~
+C:/msys64/ucrt64/incl
+ude/c++/15.2.0/bits/u
+nique_ptr.h:409:29: 
+note: no known 
+conversion for 
+argument 1 from 'mini
+db::BPlusTreeIterator
+' to 'std::unique_ptr
+<minidb::BPlusTreeIte
+rator>&&'
+  409 |       
+unique_ptr& operator=
+(unique_ptr&&) = 
+default;
+      |              
+               
+^~~~~~~~~~~~
+C:/msys64/ucrt64/incl
+ude/c++/15.2.0/bits/u
+nique_ptr.h:435:7: 
+note: candidate 3: 's
+td::unique_ptr<_Tp, 
+_Dp>& 
+std::unique_ptr<_Tp, 
+_Dp>::operator=(std::
+nullptr_t) [with _Tp 
+= minidb::BPlusTreeIt
+erator; _Dp = std::de
+fault_delete<minidb::
+BPlusTreeIterator>; 
+std::nullptr_t = 
+std::nullptr_t]'
+  435 |       
+operator=(nullptr_t) 
+noexcept
+      |       
+^~~~~~~~
+C:/msys64/ucrt64/incl
+ude/c++/15.2.0/bits/u
+nique_ptr.h:435:17: 
+note: no known 
+conversion for 
+argument 1 from 'mini
+db::BPlusTreeIterator
+' to 'std::nullptr_t'
+  435 |       
+operator=(nullptr_t) 
+noexcept
+      |              
+   ^~~~~~~~~
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\execution\
+selection_executor.cp
+p: In member 
+function 'bool minidb
+::SelectionExecutor::
+CompareValues(const 
+minidb::Value&, minid
+b::ComparisonOp, 
+const 
+minidb::Value&)':
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\execution\
+selection_executor.cp
+p:84:27: error: no 
+matching function 
+for call to 'minidb::
+Value::Compare(const 
+minidb::Value&) 
+const'
+   84 |     int cmp 
+= 
+left.Compare(right);
+      |              
+ ~~~~~~~~~~~~^~~~~~~
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\execution\
+selection_executor.cp
+p:84:27: note: there 
+is 1 candidate
+In file included 
+from include/storage/
+tuple.h:5,
+                 
+from include/executio
+n/executor.h:5,
+                 
+from include/executio
+n/selection_executor.
+h:3,
+                 
+from C:\Users\dwive\O
+neDrive\Attachments\D
+BMS_PROJECT\src\execu
+tion\selection_execut
+or.cpp:1:
+include/common/value.
+h:114:10: note: 
+candidate 1: 'bool mi
+nidb::Value::Compare(
+const 
+minidb::Value&, minid
+b::ComparisonOp) 
+const'
+  114 |     bool 
+Compare(const Value& 
+other, ComparisonOp 
+op) const {
+      |          
+^~~~~~~
+include/common/value.
+h:114:10: note: 
+candidate expects 2 
+arguments, 1 provided
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\optimizer\
+logical_plan.cpp: In 
+member function 'std:
+:unique_ptr<minidb::L
+ogicalPlanNode> minid
+b::LogicalPlanBuilder
+::BuildFilter(std::un
+ique_ptr<minidb::Logi
+calPlanNode>, const m
+inidb::Expression*)':
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\optimizer\
+logical_plan.cpp:203:
+19: error: use of 
+deleted function 
+'minidb::Expression& 
+minidb::Expression::o
+perator=(const 
+minidb::Expression&)'
+  203 |     
+*pred_copy = 
+*predicate;
+      |              
+     ^~~~~~~~~
+In file included 
+from include/optimize
+r/logical_plan.h:4,
+                 
+from C:\Users\dwive\O
+neDrive\Attachments\D
+BMS_PROJECT\src\optim
+izer\logical_plan.cpp
+:1:
+include/parser/ast.h:
+73:8: note: 
+'minidb::Expression& 
+minidb::Expression::o
+perator=(const minidb
+::Expression&)' is 
+implicitly deleted 
+because the default 
+definition would be 
+ill-formed:
+   73 | struct 
+Expression {
+      |        
+^~~~~~~~~~
+include/parser/ast.h:
+ At global scope:
+include/parser/ast.h:
+73:8: error: use of 
+deleted function 'std
+::variant<_Types>& st
+d::variant<_Types>::o
+perator=(const std::v
+ariant<_Types>&) 
+[with _Types = 
+{minidb::ColumnRef, 
+minidb::Constant, std
+::unique_ptr<minidb::
+Comparison, std::defa
+ult_delete<minidb::Co
+mparison> >, std::uni
+que_ptr<minidb::AndEx
+pr, std::default_dele
+te<minidb::AndExpr> 
+>, std::unique_ptr<mi
+nidb::OrExpr, std::de
+fault_delete<minidb::
+OrExpr> >}]'
+In file included 
+from include/common/v
+alue.h:5,
+                 
+from include/parser/a
+st.h:4:
+C:/msys64/ucrt64/incl
+ude/c++/15.2.0/varian
+t:1488:16: note: 'std
+::variant<_Types>& st
+d::variant<_Types>::o
+perator=(const std::v
+ariant<_Types>&) 
+[with _Types = 
+{minidb::ColumnRef, 
+minidb::Constant, std
+::unique_ptr<minidb::
+Comparison, std::defa
+ult_delete<minidb::Co
+mparison> >, std::uni
+que_ptr<minidb::AndEx
+pr, std::default_dele
+te<minidb::AndExpr> 
+>, std::unique_ptr<mi
+nidb::OrExpr, std::de
+fault_delete<minidb::
+OrExpr> >}]' is 
+implicitly deleted 
+because the default 
+definition would be 
+ill-formed:
+ 1488 |       
+variant& 
+operator=(const 
+variant&) = default;
+      |              
+  ^~~~~~~~
+C:/msys64/ucrt64/incl
+ude/c++/15.2.0/varian
+t:1488:16: error: 
+use of deleted 
+function 'std::_Enabl
+e_copy_move<false, 
+false, true, true, 
+_Tag>& std::_Enable_c
+opy_move<false, 
+false, true, true, _T
+ag>::operator=(const 
+std::_Enable_copy_mov
+e<false, false, 
+true, true, _Tag>&) 
+[with _Tag = std::var
+iant<minidb::ColumnRe
+f, minidb::Constant, 
+std::unique_ptr<minid
+b::Comparison, std::d
+efault_delete<minidb:
+:Comparison> >, std::
+unique_ptr<minidb::An
+dExpr, std::default_d
+elete<minidb::AndExpr
+> >, std::unique_ptr<
+minidb::OrExpr, std::
+default_delete<minidb
+::OrExpr> > >]'
+In file included 
+from C:/msys64/ucrt64
+/include/c++/15.2.0/v
+ariant:44:
+C:/msys64/ucrt64/incl
+ude/c++/15.2.0/bits/e
+nable_special_members
+.h:165:5: note: 
+declared here
+  165 |     operator=
+(_Enable_copy_move 
+const&) noexcept     
+               = 
+delete;
+      |     ^~~~~~~~
+C:/msys64/ucrt64/incl
+ude/c++/15.2.0/varian
+t:1488:16: note: use 
+'-fdiagnostics-all-ca
+ndidates' to display 
+considered candidates
+ 1488 |       
+variant& 
+operator=(const 
+variant&) = default;
+      |              
+  ^~~~~~~~
+include/parser/ast.h:
+73:8: note: use '-fdi
+agnostics-all-candida
+tes' to display 
+considered candidates
+   73 | struct 
+Expression {
+      |        
+^~~~~~~~~~
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\optimizer\
+logical_plan.cpp: In 
+member function 'std:
+:unique_ptr<minidb::L
+ogicalPlanNode> minid
+b::LogicalPlanBuilder
+::BuildFilter(std::un
+ique_ptr<minidb::Logi
+calPlanNode>, const m
+inidb::Expression*)':
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\optimizer\
+logical_plan.cpp:203:
+19: note: use '-fdiag
+nostics-all-candidate
+s' to display 
+considered candidates
+  203 |     
+*pred_copy = 
+*predicate;
+      |              
+     ^~~~~~~~~
+In file included 
+from C:\Users\dwive\O
+neDrive\Attachments\D
+BMS_PROJECT\src\recov
+ery\log_record.cpp:1:
+include/recovery/log_
+record.h:46:39: 
+error: static 
+assertion failed: 
+LogRecordHeader 
+should be 28 bytes
+   46 | static_assert
+(sizeof(LogRecordHead
+er) == 28, 
+"LogRecordHeader 
+should be 28 bytes");
+      |              
+ ~~~~~~~~~~~~~~~~~~~~
+~~~~^~~~~
+include/recovery/log_
+record.h:46:39: 
+note: the comparison 
+reduces to '(40 == 
+28)'
+In file included 
+from include/recovery
+/wal_manager.h:5,
+                 
+from include/recovery
+/recovery_manager.h:4
+,
+                 
+from C:\Users\dwive\O
+neDrive\Attachments\D
+BMS_PROJECT\src\recov
+ery\recovery_manager.
+cpp:1:
+include/recovery/log_
+record.h:46:39: 
+error: static 
+assertion failed: 
+LogRecordHeader 
+should be 28 bytes
+   46 | static_assert
+(sizeof(LogRecordHead
+er) == 28, 
+"LogRecordHeader 
+should be 28 bytes");
+      |              
+ ~~~~~~~~~~~~~~~~~~~~
+~~~~^~~~~
+include/recovery/log_
+record.h:46:39: 
+note: the comparison 
+reduces to '(40 == 
+28)'
+include/recovery/wal_
+manager.h:57:10: 
+error: 'unique_ptr' 
+in namespace 'std' 
+does not name a 
+template type
+   57 |     std::uniq
+ue_ptr<LogRecord> 
+ReadLogRecord(size_t 
+offset);
+      |          
+^~~~~~~~~~
+include/recovery/wal_
+manager.h:10:1: 
+note: 
+'std::unique_ptr' is 
+defined in header 
+'<memory>'; this is 
+probably fixable by 
+adding '#include 
+<memory>'
+    9 | #include 
+<atomic>
+  +++ |+#include 
+<memory>
+   10 | #include 
+<vector>
+In file included 
+from include/transact
+ion/transaction_manag
+er.h:4,
+                 
+from include/recovery
+/recovery_manager.h:8
+:
+include/transaction/t
+ransaction.h:12:12: 
+error: different 
+underlying type in 
+enum 'enum class mini
+db::TransactionState'
+   12 | enum class 
+TransactionState {
+      |            
+^~~~~~~~~~~~~~~~
+In file included 
+from include/recovery
+/recovery_manager.h:3
+:
+include/common/types.
+h:106:12: note: 
+previous definition 
+here
+  106 | enum class 
+TransactionState : 
+uint8_t {
+      |            
+^~~~~~~~~~~~~~~~
+include/transaction/t
+ransaction.h:12:12: 
+error: multiple 
+definition of 'enum 
+class minidb::Transac
+tionState'
+   12 | enum class 
+TransactionState {
+      |            
+^~~~~~~~~~~~~~~~
+include/common/types.
+h:106:12: note: 
+previous definition 
+here
+  106 | enum class 
+TransactionState : 
+uint8_t {
+      |            
+^~~~~~~~~~~~~~~~
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\recovery\r
+ecovery_manager.cpp: 
+In member function 
+'void minidb::Recover
+yManager::AnalysisPha
+se()':
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\recovery\r
+ecovery_manager.cpp:7
+7:37: error: 'class 
+minidb::WALManager' 
+has no member named 
+'ReadLogRecord'; did 
+you mean 
+'AppendLogRecord'?
+   77 |         auto 
+record = wal_manager_
+->ReadLogRecord(offse
+t);
+      |              
+                     
+  ^~~~~~~~~~~~~
+      |              
+                     
+  AppendLogRecord
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\recovery\r
+ecovery_manager.cpp:8
+4:72: error: no 
+match for 
+'operator=' (operand 
+types are 'std::unord
+ered_map<long long 
+unsigned int, minidb:
+:RecoveryManager::Tra
+nsactionInfo>::mapped
+_type' {aka 'minidb::
+RecoveryManager::Tran
+sactionInfo'} and 
+'<brace-enclosed 
+initializer list>')
+   84 |              
+   
+active_txns_[txn_id] 
+= {txn_id, 
+record->GetLSN(), 
+false};
+      |              
+                     
+                     
+                ^
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\recovery\r
+ecovery_manager.cpp:8
+4:72: note: there 
+are 2 candidates
+include/recovery/reco
+very_manager.h:85:12:
+ note: candidate 1: 
+'constexpr minidb::Re
+coveryManager::Transa
+ctionInfo& minidb::Re
+coveryManager::Transa
+ctionInfo::operator=(
+const minidb::Recover
+yManager::Transaction
+Info&)'
+   85 |     struct 
+TransactionInfo {
+      |            
+^~~~~~~~~~~~~~~
+include/recovery/reco
+very_manager.h:85:12:
+ note: no known 
+conversion for 
+argument 1 from 
+'<brace-enclosed 
+initializer list>' 
+to 'const minidb::Rec
+overyManager::Transac
+tionInfo&'
+include/recovery/reco
+very_manager.h:85:12:
+ note: candidate 2: 
+'constexpr minidb::Re
+coveryManager::Transa
+ctionInfo& minidb::Re
+coveryManager::Transa
+ctionInfo::operator=(
+minidb::RecoveryManag
+er::TransactionInfo&&
+)'
+include/recovery/reco
+very_manager.h:85:12:
+ note: no known 
+conversion for 
+argument 1 from 
+'<brace-enclosed 
+initializer list>' 
+to 'minidb::RecoveryM
+anager::TransactionIn
+fo&&'
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\recovery\r
+ecovery_manager.cpp: 
+In member function 
+'void minidb::Recover
+yManager::RedoPhase()
+':
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\recovery\r
+ecovery_manager.cpp:1
+19:37: error: 'class 
+minidb::WALManager' 
+has no member named 
+'ReadLogRecord'; did 
+you mean 
+'AppendLogRecord'?
+  119 |         auto 
+record = wal_manager_
+->ReadLogRecord(offse
+t);
+      |              
+                     
+  ^~~~~~~~~~~~~
+      |              
+                     
+  AppendLogRecord
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\recovery\r
+ecovery_manager.cpp: 
+In member function 
+'void minidb::Recover
+yManager::UndoPhase()
+':
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\recovery\r
+ecovery_manager.cpp:1
+51:41: error: 'class 
+minidb::WALManager' 
+has no member named 
+'ReadLogRecord'; did 
+you mean 
+'AppendLogRecord'?
+  151 |             
+auto record = wal_man
+ager_->ReadLogRecord(
+lsn - 1);  // 
+Simplified offset
+      |              
+                     
+      ^~~~~~~~~~~~~
+      |              
+                     
+      AppendLogRecord
+In file included 
+from include/recovery
+/wal_manager.h:5,
+                 
+from C:\Users\dwive\O
+neDrive\Attachments\D
+BMS_PROJECT\src\recov
+ery\wal_manager.cpp:1
+:
+include/recovery/log_
+record.h:46:39: 
+error: static 
+assertion failed: 
+LogRecordHeader 
+should be 28 bytes
+   46 | static_assert
+(sizeof(LogRecordHead
+er) == 28, 
+"LogRecordHeader 
+should be 28 bytes");
+      |              
+ ~~~~~~~~~~~~~~~~~~~~
+~~~~^~~~~
+include/recovery/log_
+record.h:46:39: 
+note: the comparison 
+reduces to '(40 == 
+28)'
+include/recovery/wal_
+manager.h:57:10: 
+error: 'unique_ptr' 
+in namespace 'std' 
+does not name a 
+template type
+   57 |     std::uniq
+ue_ptr<LogRecord> 
+ReadLogRecord(size_t 
+offset);
+      |          
+^~~~~~~~~~
+include/recovery/wal_
+manager.h:10:1: 
+note: 
+'std::unique_ptr' is 
+defined in header 
+'<memory>'; this is 
+probably fixable by 
+adding '#include 
+<memory>'
+    9 | #include 
+<atomic>
+  +++ |+#include 
+<memory>
+   10 | #include 
+<vector>
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\recovery\w
+al_manager.cpp: In 
+constructor 'minidb::
+WALManager::WALManage
+r(const 
+std::string&)':
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\recovery\w
+al_manager.cpp:20:31:
+ error: 'struct 
+minidb::Config' has 
+no member named 
+'log_buffer_size'
+   20 |     log_buffe
+r_.resize(config.log_
+buffer_size);
+      |              
+                 
+^~~~~~~~~~~~~~~
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\recovery\w
+al_manager.cpp: At 
+global scope:
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\recovery\w
+al_manager.cpp:88:28:
+ error: no 
+declaration matches '
+std::unique_ptr<minid
+b::LogRecord> minidb:
+:WALManager::ReadLogR
+ecord(size_t)'
+   88 | std::unique_p
+tr<LogRecord> WALMana
+ger::ReadLogRecord(si
+ze_t offset) {
+      |              
+              
+^~~~~~~~~~
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\recovery\w
+al_manager.cpp:88:28:
+ note: no functions 
+named 'std::unique_pt
+r<minidb::LogRecord> 
+minidb::WALManager::R
+eadLogRecord(size_t)'
+include/recovery/wal_
+manager.h:25:7: 
+note: 'class 
+minidb::WALManager' 
+defined here
+   25 | class 
+WALManager {
+      |       
+^~~~~~~~~~
+In file included 
+from C:\Users\dwive\O
+neDrive\Attachments\D
+BMS_PROJECT\src\trans
+action\mvcc_manager.c
+pp:1:
+include/transaction/m
+vcc_manager.h:102:48:
+ error: 'Hash' is 
+not a member of 
+'minidb::RID'
+  102 |     std::unor
+dered_map<RID, 
+VersionInfo*, 
+RID::Hash> 
+version_chains_;
+      |              
+                     
+             ^~~~
+include/transaction/m
+vcc_manager.h:102:52:
+ error: template 
+argument 3 is invalid
+  102 |     std::unor
+dered_map<RID, 
+VersionInfo*, 
+RID::Hash> 
+version_chains_;
+      |              
+                     
+                 ^
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\mvcc_manager.cpp: 
+In member function 
+'void minidb::MVCCMan
+ager::CreateVersion(c
+onst minidb::RID&, 
+const 
+minidb::Tuple&, minid
+b::TransactionID)':
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\mvcc_manager.cpp:20
+:10: error: 
+'unique_lock' is not 
+a member of 'std'
+   20 |     
+std::unique_lock 
+lock(version_latch_);
+      |          
+^~~~~~~~~~~
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\mvcc_manager.cpp:2:
+1: note: 
+'std::unique_lock' 
+is defined in header 
+'<mutex>'; this is 
+probably fixable by 
+adding '#include 
+<mutex>'
+    1 | #include "tra
+nsaction/mvcc_manager
+.h"
+  +++ |+#include 
+<mutex>
+    2 | 
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\mvcc_manager.cpp:28
+:20: error: no match 
+for 'operator[]' 
+(operand types are 
+'int' and 'const 
+minidb::RID')
+   28 |     
+version_chains_[rid] 
+= version;
+      |              
+      ^
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\mvcc_manager.cpp: 
+In member function 
+'void minidb::MVCCMan
+ager::UpdateVersion(c
+onst minidb::RID&, 
+const 
+minidb::Tuple&, minid
+b::TransactionID)':
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\mvcc_manager.cpp:33
+:10: error: 
+'unique_lock' is not 
+a member of 'std'
+   33 |     
+std::unique_lock 
+lock(version_latch_);
+      |          
+^~~~~~~~~~~
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\mvcc_manager.cpp:33
+:10: note: 
+'std::unique_lock' 
+is defined in header 
+'<mutex>'; this is 
+probably fixable by 
+adding '#include 
+<mutex>'
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\mvcc_manager.cpp:35
+:31: error: request 
+for member 'find' in 
+'((minidb::MVCCManage
+r*)this)->minidb::MVC
+CManager::version_cha
+ins_', which is of 
+non-class type 'int'
+   35 |     auto it 
+= version_chains_.fin
+d(rid);
+      |              
+                 ^~~~
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\mvcc_manager.cpp:36
+:31: error: request 
+for member 'end' in '
+((minidb::MVCCManager
+*)this)->minidb::MVCC
+Manager::version_chai
+ns_', which is of 
+non-class type 'int'
+   36 |     if (it 
+== version_chains_.en
+d()) {
+      |              
+                 ^~~
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\mvcc_manager.cpp:38
+:9: error: 'lock' 
+was not declared in 
+this scope; did you 
+mean 'clock'?
+   38 |         
+lock.unlock();
+      |         ^~~~
+      |         clock
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\mvcc_manager.cpp:56
+:20: error: no match 
+for 'operator[]' 
+(operand types are 
+'int' and 'const 
+minidb::RID')
+   56 |     
+version_chains_[rid] 
+= new_version;
+      |              
+      ^
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\mvcc_manager.cpp: 
+In member function 
+'void minidb::MVCCMan
+ager::DeleteVersion(c
+onst minidb::RID&, mi
+nidb::TransactionID)'
+:
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\mvcc_manager.cpp:60
+:10: error: 
+'unique_lock' is not 
+a member of 'std'
+   60 |     
+std::unique_lock 
+lock(version_latch_);
+      |          
+^~~~~~~~~~~
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\mvcc_manager.cpp:60
+:10: note: 
+'std::unique_lock' 
+is defined in header 
+'<mutex>'; this is 
+probably fixable by 
+adding '#include 
+<mutex>'
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\mvcc_manager.cpp:62
+:31: error: request 
+for member 'find' in 
+'((minidb::MVCCManage
+r*)this)->minidb::MVC
+CManager::version_cha
+ins_', which is of 
+non-class type 'int'
+   62 |     auto it 
+= version_chains_.fin
+d(rid);
+      |              
+                 ^~~~
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\mvcc_manager.cpp:63
+:31: error: request 
+for member 'end' in '
+((minidb::MVCCManager
+*)this)->minidb::MVCC
+Manager::version_chai
+ns_', which is of 
+non-class type 'int'
+   63 |     if (it 
+== version_chains_.en
+d()) {
+      |              
+                 ^~~
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\mvcc_manager.cpp: 
+In member function 
+'bool minidb::MVCCMan
+ager::GetVisibleVersi
+on(const 
+minidb::RID&, minidb:
+:TransactionID, minid
+b::TransactionID, 
+minidb::Tuple*)':
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\mvcc_manager.cpp:75
+:31: error: request 
+for member 'find' in 
+'((minidb::MVCCManage
+r*)this)->minidb::MVC
+CManager::version_cha
+ins_', which is of 
+non-class type 'int'
+   75 |     auto it 
+= version_chains_.fin
+d(rid);
+      |              
+                 ^~~~
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\mvcc_manager.cpp:76
+:31: error: request 
+for member 'end' in '
+((minidb::MVCCManager
+*)this)->minidb::MVCC
+Manager::version_chai
+ns_', which is of 
+non-class type 'int'
+   76 |     if (it 
+== version_chains_.en
+d()) {
+      |              
+                 ^~~
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\mvcc_manager.cpp: 
+In member function 
+'void minidb::MVCCMan
+ager::GarbageCollect(
+minidb::TransactionID
+)':
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\mvcc_manager.cpp:12
+4:10: error: 
+'unique_lock' is not 
+a member of 'std'
+  124 |     
+std::unique_lock 
+lock(version_latch_);
+      |          
+^~~~~~~~~~~
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\mvcc_manager.cpp:12
+4:10: note: 
+'std::unique_lock' 
+is defined in header 
+'<mutex>'; this is 
+probably fixable by 
+adding '#include 
+<mutex>'
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\mvcc_manager.cpp:12
+6:30: error: 'begin' 
+was not declared in 
+this scope; did you 
+mean 'std::begin'?
+  126 |     for 
+(auto& [rid, head] : 
+version_chains_) {
+      |              
+                
+^~~~~~~~~~~~~~~
+      |              
+                
+std::begin
+In file included 
+from C:/msys64/ucrt64
+/include/c++/15.2.0/s
+tring:55,
+                 
+from include/common/t
+ypes.h:4,
+                 
+from include/transact
+ion/mvcc_manager.h:3:
+C:/msys64/ucrt64/incl
+ude/c++/15.2.0/bits/r
+ange_access.h:120:37:
+ note: 'std::begin' 
+declared here
+  120 |   
+template<typename 
+_Tp> const _Tp* 
+begin(const 
+valarray<_Tp>&) 
+noexcept;
+      |              
+                     
+  ^~~~~
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\mvcc_manager.cpp:12
+6:30: error: 'end' 
+was not declared in 
+this scope; did you 
+mean 'std::end'?
+  126 |     for 
+(auto& [rid, head] : 
+version_chains_) {
+      |              
+                
+^~~~~~~~~~~~~~~
+      |              
+                
+std::end
+C:/msys64/ucrt64/incl
+ude/c++/15.2.0/bits/r
+ange_access.h:122:37:
+ note: 'std::end' 
+declared here
+  122 |   
+template<typename 
+_Tp> const _Tp* 
+end(const 
+valarray<_Tp>&) 
+noexcept;
+      |              
+                     
+  ^~~
+In file included 
+from C:\Users\dwive\O
+neDrive\Attachments\D
+BMS_PROJECT\src\trans
+action\transaction.cp
+p:1:
+include/transaction/t
+ransaction.h:12:12: 
+error: different 
+underlying type in 
+enum 'enum class mini
+db::TransactionState'
+   12 | enum class 
+TransactionState {
+      |            
+^~~~~~~~~~~~~~~~
+In file included 
+from include/transact
+ion/transaction.h:3:
+include/common/types.
+h:106:12: note: 
+previous definition 
+here
+  106 | enum class 
+TransactionState : 
+uint8_t {
+      |            
+^~~~~~~~~~~~~~~~
+include/transaction/t
+ransaction.h:12:12: 
+error: multiple 
+definition of 'enum 
+class minidb::Transac
+tionState'
+   12 | enum class 
+TransactionState {
+      |            
+^~~~~~~~~~~~~~~~
+include/common/types.
+h:106:12: note: 
+previous definition 
+here
+  106 | enum class 
+TransactionState : 
+uint8_t {
+      |            
+^~~~~~~~~~~~~~~~
+In file included 
+from include/transact
+ion/transaction_manag
+er.h:4,
+                 
+from C:\Users\dwive\O
+neDrive\Attachments\D
+BMS_PROJECT\src\trans
+action\transaction_ma
+nager.cpp:1:
+include/transaction/t
+ransaction.h:12:12: 
+error: different 
+underlying type in 
+enum 'enum class mini
+db::TransactionState'
+   12 | enum class 
+TransactionState {
+      |            
+^~~~~~~~~~~~~~~~
+In file included 
+from include/transact
+ion/transaction_manag
+er.h:3:
+include/common/types.
+h:106:12: note: 
+previous definition 
+here
+  106 | enum class 
+TransactionState : 
+uint8_t {
+      |            
+^~~~~~~~~~~~~~~~
+include/transaction/t
+ransaction.h:12:12: 
+error: multiple 
+definition of 'enum 
+class minidb::Transac
+tionState'
+   12 | enum class 
+TransactionState {
+      |            
+^~~~~~~~~~~~~~~~
+include/common/types.
+h:106:12: note: 
+previous definition 
+here
+  106 | enum class 
+TransactionState : 
+uint8_t {
+      |            
+^~~~~~~~~~~~~~~~
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\transaction_manager
+.cpp: In destructor '
+minidb::TransactionMa
+nager::~TransactionMa
+nager()':
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\transaction_manager
+.cpp:11:10: error: 
+'unique_lock' is not 
+a member of 'std'
+   11 |     
+std::unique_lock 
+lock(txn_map_latch_);
+      |          
+^~~~~~~~~~~
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\transaction_manager
+.cpp:2:1: note: 
+'std::unique_lock' 
+is defined in header 
+'<mutex>'; this is 
+probably fixable by 
+adding '#include 
+<mutex>'
+    1 | #include "tra
+nsaction/transaction_
+manager.h"
+  +++ |+#include 
+<mutex>
+    2 | 
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\transaction_manager
+.cpp: In member 
+function 'minidb::Tra
+nsaction* minidb::Tra
+nsactionManager::Begi
+nTransaction(minidb::
+IsolationLevel)':
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\transaction_manager
+.cpp:25:14: error: 
+'unique_lock' is not 
+a member of 'std'
+   25 |         
+std::unique_lock 
+lock(txn_map_latch_);
+      |              
+^~~~~~~~~~~
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\transaction_manager
+.cpp:25:14: note: 
+'std::unique_lock' 
+is defined in header 
+'<mutex>'; this is 
+probably fixable by 
+adding '#include 
+<mutex>'
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\transaction_manager
+.cpp: In member 
+function 'void minidb
+::TransactionManager:
+:RemoveTransaction(mi
+nidb::TransactionID)'
+:
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\transaction_manager
+.cpp:92:10: error: 
+'unique_lock' is not 
+a member of 'std'
+   92 |     
+std::unique_lock 
+lock(txn_map_latch_);
+      |          
+^~~~~~~~~~~
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\transaction_manager
+.cpp:92:10: note: 
+'std::unique_lock' 
+is defined in header 
+'<mutex>'; this is 
+probably fixable by 
+adding '#include 
+<mutex>'

@@ -1,0 +1,196 @@
+﻿g++.exe : In file 
+included from C:\User
+s\dwive\OneDrive\Atta
+chments\DBMS_PROJECT\
+src\optimizer\statist
+ics_manager.cpp:1:
+At line:1 char:1
++ & g++ -std=c++17 
+-Iinclude -o 
+dbms.exe 
+(Get-ChildItem -Path 
+src -Recu ...
++ ~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~
+    + CategoryInfo   
+           : NotSpe  
+  cified: (In file   
+  include..._mana    
+ger.cpp:1::Strin    
+g) [], RemoteExc    
+eption
+    + FullyQualified 
+   ErrorId : Native  
+  CommandError
+ 
+include/optimizer/sta
+tistics_manager.h:219
+:15: error: 
+'Expression' does 
+not name a type
+  219 |         
+const Expression* 
+predicate) const;
+      |              
+ ^~~~~~~~~~
+include/optimizer/sta
+tistics_manager.h:227
+:15: error: 
+'Expression' does 
+not name a type
+  227 |         
+const Expression* 
+join_condition) 
+const;
+      |              
+ ^~~~~~~~~~
+include/optimizer/sta
+tistics_manager.h:247
+:15: error: 
+'Expression' does 
+not name a type
+  247 |         
+const Expression* 
+predicate) const;
+      |              
+ ^~~~~~~~~~
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\optimizer\
+statistics_manager.cp
+p:7:12: error: no 
+declaration matches 
+'minidb::TableStats m
+inidb::StatisticsMana
+ger::GetTableStats(co
+nst std::string&)'
+    7 | TableStats St
+atisticsManager::GetT
+ableStats(const 
+std::string& 
+table_name) {
+      |            
+^~~~~~~~~~~~~~~~~
+include/optimizer/sta
+tistics_manager.h:203
+:17: note: 
+candidates are: 
+'minidb::TableStats* 
+minidb::StatisticsMan
+ager::GetTableStats(c
+onst std::string&)'
+  203 |     
+TableStats* 
+GetTableStats(const 
+std::string& 
+table_name);
+      |              
+   ^~~~~~~~~~~~~
+include/optimizer/sta
+tistics_manager.h:202
+:23: note:           
+      'const 
+minidb::TableStats* m
+inidb::StatisticsMana
+ger::GetTableStats(co
+nst std::string&) 
+const'
+  202 |     const 
+TableStats* 
+GetTableStats(const 
+std::string& 
+table_name) const;
+      |              
+         
+^~~~~~~~~~~~~
+include/optimizer/sta
+tistics_manager.h:177
+:7: note: 'class mini
+db::StatisticsManager
+' defined here
+  177 | class 
+StatisticsManager {
+      |       
+^~~~~~~~~~~~~~~~~
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\optimizer\
+statistics_manager.cp
+p:12:12: error: no 
+declaration matches 
+'minidb::IndexStats m
+inidb::StatisticsMana
+ger::GetIndexStats(co
+nst std::string&) 
+const'
+   12 | IndexStats St
+atisticsManager::GetI
+ndexStats(const 
+std::string& 
+index_name) const {
+      |            
+^~~~~~~~~~~~~~~~~
+include/optimizer/sta
+tistics_manager.h:208
+:23: note: candidate 
+is: 'const 
+minidb::IndexStats* m
+inidb::StatisticsMana
+ger::GetIndexStats(co
+nst std::string&) 
+const'
+  208 |     const 
+IndexStats* 
+GetIndexStats(const 
+std::string& 
+index_name) const;
+      |              
+         
+^~~~~~~~~~~~~
+include/optimizer/sta
+tistics_manager.h:177
+:7: note: 'class mini
+db::StatisticsManager
+' defined here
+  177 | class 
+StatisticsManager {
+      |       
+^~~~~~~~~~~~~~~~~
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\optimizer\
+statistics_manager.cp
+p:17:6: error: no 
+declaration matches 
+'void minidb::Statist
+icsManager::UpdateTab
+leStats(const 
+std::string&)'
+   17 | void Statisti
+csManager::UpdateTabl
+eStats(const 
+std::string& 
+table_name) {
+      |      
+^~~~~~~~~~~~~~~~~
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\optimizer\
+statistics_manager.cp
+p:17:6: note: no 
+functions named 
+'void minidb::Statist
+icsManager::UpdateTab
+leStats(const 
+std::string&)'
+include/optimizer/sta
+tistics_manager.h:177
+:7: note: 'class mini
+db::StatisticsManager
+' defined here
+  177 | class 
+StatisticsManager {
+      |       
+^~~~~~~~~~~~~~~~~

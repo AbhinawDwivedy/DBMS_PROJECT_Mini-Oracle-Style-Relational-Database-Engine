@@ -1,0 +1,571 @@
+﻿g++.exe : In file 
+included from include
+/recovery/recovery_ma
+nager.h:4,
+At line:1 char:1
++ & g++ -std=c++17 
+-Iinclude -o 
+dbms.exe 
+(Get-ChildItem -Path 
+src -Recu ...
++ ~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~
+    + CategoryInfo   
+           : NotSpe  
+  cified: (In file   
+  include...ry_ma    
+nager.h:4,:Strin    
+g) [], RemoteExc    
+eption
+    + FullyQualified 
+   ErrorId : Native  
+  CommandError
+ 
+                 
+from C:\Users\dwive\O
+neDrive\Attachments\D
+BMS_PROJECT\src\recov
+ery\recovery_manager.
+cpp:1:
+include/recovery/wal_
+manager.h:57:10: 
+error: 'unique_ptr' 
+in namespace 'std' 
+does not name a 
+template type
+   57 |     std::uniq
+ue_ptr<LogRecord> 
+ReadLogRecord(size_t 
+offset);
+      |          
+^~~~~~~~~~
+include/recovery/wal_
+manager.h:10:1: 
+note: 
+'std::unique_ptr' is 
+defined in header 
+'<memory>'; this is 
+probably fixable by 
+adding '#include 
+<memory>'
+    9 | #include 
+<atomic>
+  +++ |+#include 
+<memory>
+   10 | #include 
+<vector>
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\recovery\r
+ecovery_manager.cpp: 
+In member function 
+'void minidb::Recover
+yManager::AnalysisPha
+se()':
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\recovery\r
+ecovery_manager.cpp:7
+7:37: error: 'class 
+minidb::WALManager' 
+has no member named 
+'ReadLogRecord'; did 
+you mean 
+'AppendLogRecord'?
+   77 |         auto 
+record = wal_manager_
+->ReadLogRecord(offse
+t);
+      |              
+                     
+  ^~~~~~~~~~~~~
+      |              
+                     
+  AppendLogRecord
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\recovery\r
+ecovery_manager.cpp:8
+4:72: error: no 
+match for 
+'operator=' (operand 
+types are 'std::unord
+ered_map<long long 
+unsigned int, minidb:
+:RecoveryManager::Tra
+nsactionInfo>::mapped
+_type' {aka 'minidb::
+RecoveryManager::Tran
+sactionInfo'} and 
+'<brace-enclosed 
+initializer list>')
+   84 |              
+   
+active_txns_[txn_id] 
+= {txn_id, 
+record->GetLSN(), 
+false};
+      |              
+                     
+                     
+                ^
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\recovery\r
+ecovery_manager.cpp:8
+4:72: note: there 
+are 2 candidates
+include/recovery/reco
+very_manager.h:85:12:
+ note: candidate 1: 
+'constexpr minidb::Re
+coveryManager::Transa
+ctionInfo& minidb::Re
+coveryManager::Transa
+ctionInfo::operator=(
+const minidb::Recover
+yManager::Transaction
+Info&)'
+   85 |     struct 
+TransactionInfo {
+      |            
+^~~~~~~~~~~~~~~
+include/recovery/reco
+very_manager.h:85:12:
+ note: no known 
+conversion for 
+argument 1 from 
+'<brace-enclosed 
+initializer list>' 
+to 'const minidb::Rec
+overyManager::Transac
+tionInfo&'
+include/recovery/reco
+very_manager.h:85:12:
+ note: candidate 2: 
+'constexpr minidb::Re
+coveryManager::Transa
+ctionInfo& minidb::Re
+coveryManager::Transa
+ctionInfo::operator=(
+minidb::RecoveryManag
+er::TransactionInfo&&
+)'
+include/recovery/reco
+very_manager.h:85:12:
+ note: no known 
+conversion for 
+argument 1 from 
+'<brace-enclosed 
+initializer list>' 
+to 'minidb::RecoveryM
+anager::TransactionIn
+fo&&'
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\recovery\r
+ecovery_manager.cpp: 
+In member function 
+'void minidb::Recover
+yManager::RedoPhase()
+':
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\recovery\r
+ecovery_manager.cpp:1
+19:37: error: 'class 
+minidb::WALManager' 
+has no member named 
+'ReadLogRecord'; did 
+you mean 
+'AppendLogRecord'?
+  119 |         auto 
+record = wal_manager_
+->ReadLogRecord(offse
+t);
+      |              
+                     
+  ^~~~~~~~~~~~~
+      |              
+                     
+  AppendLogRecord
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\recovery\r
+ecovery_manager.cpp: 
+In member function 
+'void minidb::Recover
+yManager::UndoPhase()
+':
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\recovery\r
+ecovery_manager.cpp:1
+51:41: error: 'class 
+minidb::WALManager' 
+has no member named 
+'ReadLogRecord'; did 
+you mean 
+'AppendLogRecord'?
+  151 |             
+auto record = wal_man
+ager_->ReadLogRecord(
+lsn - 1);  // 
+Simplified offset
+      |              
+                     
+      ^~~~~~~~~~~~~
+      |              
+                     
+      AppendLogRecord
+In file included 
+from C:\Users\dwive\O
+neDrive\Attachments\D
+BMS_PROJECT\src\recov
+ery\wal_manager.cpp:1
+:
+include/recovery/wal_
+manager.h:57:10: 
+error: 'unique_ptr' 
+in namespace 'std' 
+does not name a 
+template type
+   57 |     std::uniq
+ue_ptr<LogRecord> 
+ReadLogRecord(size_t 
+offset);
+      |          
+^~~~~~~~~~
+include/recovery/wal_
+manager.h:10:1: 
+note: 
+'std::unique_ptr' is 
+defined in header 
+'<memory>'; this is 
+probably fixable by 
+adding '#include 
+<memory>'
+    9 | #include 
+<atomic>
+  +++ |+#include 
+<memory>
+   10 | #include 
+<vector>
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\recovery\w
+al_manager.cpp: In 
+constructor 'minidb::
+WALManager::WALManage
+r(const 
+std::string&)':
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\recovery\w
+al_manager.cpp:20:31:
+ error: 'struct 
+minidb::Config' has 
+no member named 
+'log_buffer_size'
+   20 |     log_buffe
+r_.resize(config.log_
+buffer_size);
+      |              
+                 
+^~~~~~~~~~~~~~~
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\recovery\w
+al_manager.cpp: At 
+global scope:
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\recovery\w
+al_manager.cpp:88:28:
+ error: no 
+declaration matches '
+std::unique_ptr<minid
+b::LogRecord> minidb:
+:WALManager::ReadLogR
+ecord(size_t)'
+   88 | std::unique_p
+tr<LogRecord> WALMana
+ger::ReadLogRecord(si
+ze_t offset) {
+      |              
+              
+^~~~~~~~~~
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\recovery\w
+al_manager.cpp:88:28:
+ note: no functions 
+named 'std::unique_pt
+r<minidb::LogRecord> 
+minidb::WALManager::R
+eadLogRecord(size_t)'
+include/recovery/wal_
+manager.h:25:7: 
+note: 'class 
+minidb::WALManager' 
+defined here
+   25 | class 
+WALManager {
+      |       
+^~~~~~~~~~
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\mvcc_manager.cpp: 
+In member function 
+'void minidb::MVCCMan
+ager::CreateVersion(c
+onst minidb::RID&, 
+const 
+minidb::Tuple&, minid
+b::TransactionID)':
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\mvcc_manager.cpp:20
+:10: error: 
+'unique_lock' is not 
+a member of 'std'
+   20 |     
+std::unique_lock 
+lock(version_latch_);
+      |          
+^~~~~~~~~~~
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\mvcc_manager.cpp:2:
+1: note: 
+'std::unique_lock' 
+is defined in header 
+'<mutex>'; this is 
+probably fixable by 
+adding '#include 
+<mutex>'
+    1 | #include "tra
+nsaction/mvcc_manager
+.h"
+  +++ |+#include 
+<mutex>
+    2 | 
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\mvcc_manager.cpp: 
+In member function 
+'void minidb::MVCCMan
+ager::UpdateVersion(c
+onst minidb::RID&, 
+const 
+minidb::Tuple&, minid
+b::TransactionID)':
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\mvcc_manager.cpp:33
+:10: error: 
+'unique_lock' is not 
+a member of 'std'
+   33 |     
+std::unique_lock 
+lock(version_latch_);
+      |          
+^~~~~~~~~~~
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\mvcc_manager.cpp:33
+:10: note: 
+'std::unique_lock' 
+is defined in header 
+'<mutex>'; this is 
+probably fixable by 
+adding '#include 
+<mutex>'
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\mvcc_manager.cpp:38
+:9: error: 'lock' 
+was not declared in 
+this scope; did you 
+mean 'clock'?
+   38 |         
+lock.unlock();
+      |         ^~~~
+      |         clock
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\mvcc_manager.cpp: 
+In member function 
+'void minidb::MVCCMan
+ager::DeleteVersion(c
+onst minidb::RID&, mi
+nidb::TransactionID)'
+:
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\mvcc_manager.cpp:60
+:10: error: 
+'unique_lock' is not 
+a member of 'std'
+   60 |     
+std::unique_lock 
+lock(version_latch_);
+      |          
+^~~~~~~~~~~
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\mvcc_manager.cpp:60
+:10: note: 
+'std::unique_lock' 
+is defined in header 
+'<mutex>'; this is 
+probably fixable by 
+adding '#include 
+<mutex>'
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\mvcc_manager.cpp: 
+In member function 
+'void minidb::MVCCMan
+ager::GarbageCollect(
+minidb::TransactionID
+)':
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\mvcc_manager.cpp:12
+4:10: error: 
+'unique_lock' is not 
+a member of 'std'
+  124 |     
+std::unique_lock 
+lock(version_latch_);
+      |          
+^~~~~~~~~~~
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\mvcc_manager.cpp:12
+4:10: note: 
+'std::unique_lock' 
+is defined in header 
+'<mutex>'; this is 
+probably fixable by 
+adding '#include 
+<mutex>'
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\transaction_manager
+.cpp: In destructor '
+minidb::TransactionMa
+nager::~TransactionMa
+nager()':
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\transaction_manager
+.cpp:11:10: error: 
+'unique_lock' is not 
+a member of 'std'
+   11 |     
+std::unique_lock 
+lock(txn_map_latch_);
+      |          
+^~~~~~~~~~~
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\transaction_manager
+.cpp:2:1: note: 
+'std::unique_lock' 
+is defined in header 
+'<mutex>'; this is 
+probably fixable by 
+adding '#include 
+<mutex>'
+    1 | #include "tra
+nsaction/transaction_
+manager.h"
+  +++ |+#include 
+<mutex>
+    2 | 
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\transaction_manager
+.cpp: In member 
+function 'minidb::Tra
+nsaction* minidb::Tra
+nsactionManager::Begi
+nTransaction(minidb::
+IsolationLevel)':
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\transaction_manager
+.cpp:25:14: error: 
+'unique_lock' is not 
+a member of 'std'
+   25 |         
+std::unique_lock 
+lock(txn_map_latch_);
+      |              
+^~~~~~~~~~~
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\transaction_manager
+.cpp:25:14: note: 
+'std::unique_lock' 
+is defined in header 
+'<mutex>'; this is 
+probably fixable by 
+adding '#include 
+<mutex>'
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\transaction_manager
+.cpp: In member 
+function 'void minidb
+::TransactionManager:
+:RemoveTransaction(mi
+nidb::TransactionID)'
+:
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\transaction_manager
+.cpp:92:10: error: 
+'unique_lock' is not 
+a member of 'std'
+   92 |     
+std::unique_lock 
+lock(txn_map_latch_);
+      |          
+^~~~~~~~~~~
+C:\Users\dwive\OneDri
+ve\Attachments\DBMS_P
+ROJECT\src\transactio
+n\transaction_manager
+.cpp:92:10: note: 
+'std::unique_lock' 
+is defined in header 
+'<mutex>'; this is 
+probably fixable by 
+adding '#include 
+<mutex>'
